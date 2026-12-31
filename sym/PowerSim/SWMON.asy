@@ -5,6 +5,19 @@ LINE Normal 0 -64 0 -48
 LINE Normal 48 48 33 64 1
 LINE Normal 63 64 48 48 1
 LINE Normal 0 64 0 48
+LINE Normal 0 -32 0 -48 2
+LINE Normal 0 48 0 0 2
+LINE Normal -8 0 0 0 2
+LINE Normal -8 -4 -8 4 2
+LINE Normal -32 -24 -32 -40 2
+LINE Normal -32 9 -32 -7 2
+LINE Normal -32 -32 0 -32 2
+LINE Normal -32 32 0 32 2
+LINE Normal -32 40 -32 24 2
+LINE Normal -32 0 -8 -4 2
+LINE Normal -8 4 -32 0 2
+LINE Normal -40 32 -40 -32 2
+LINE Normal -48 32 -40 32 2
 RECTANGLE Normal -64 -64 80 64 1
 WINDOW 0 48 -64 Bottom 2
 SYMATTR SpiceLine gatepwr=0
@@ -33,9 +46,9 @@ PINATTR SpiceOrder 7
 PIN 80 16 RIGHT 8
 PINATTR PinName Q
 PINATTR SpiceOrder 8
-PIN 0 48 NONE 8
-PINATTR PinName s2
-PINATTR SpiceOrder 10
 PIN 0 64 NONE 8
 PINATTR PinName s
 PINATTR SpiceOrder 9
+PIN 0 48 NONE 8
+PINATTR PinName s2
+PINATTR SpiceOrder 10
