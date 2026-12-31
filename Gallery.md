@@ -27,6 +27,9 @@ This gallery presents example circuits included in **LTspicePowerSim**, all prov
   - [PMSM Drives](#pmsm-drives)
 - [Battery & Energy Storage](#battery--energy-storage)
   - [Battery Models](#battery-models)
+- [Power Device Characterization](#power-device-characterization)
+  - [Switching Characteristics](#switching-characteristics)
+  - [Power Loss Analysis](#power-loss-analysis)
 - [Component Usage Matrix](#component-usage-matrix)
 
 
@@ -446,8 +449,34 @@ Equivalent circuit model for battery behavior and system-level simulation.
 example/06_BatteryAndEnergyStorage/01_BatteryModels/BUCK_CCCV/BUCK_CCCV.png
 )
 
+
+---
+## Power Device Characterization
+
+### Switching Characteristics
+
+#### Double Pulse Test
+Double pulse test for evaluating power device switching characteristics, including turn-on and turn-off energy and gate charge, using the SWMON model.
+
+![LTspice schematic: Double pulse test for power device switching characterization](example/07_PowerDeviceCharacterization/01_SwitchingCharacteristics/DOUBLE_PULSE/DOUBLE_PULSE.png)
+
 ---
 
+### Power Loss Analysis
+
+#### Synchronous Buck Converter – Switching Loss Analysis
+Peak current-mode synchronous buck converter demonstrating switching and conduction loss analysis of the high-side and low-side MOSFETs using the SWMON model.
+
+![LTspice schematic: Synchronous buck converter switching loss analysis](example/07_PowerDeviceCharacterization/02_PowerLossAnalysis/BUCK_SYNC_SWLOSS/BUCK_SYNC_SWLOSS.png)
+
+---
+
+#### Asynchronous Buck Converter – Switching Loss Analysis
+Peak current-mode asynchronous buck converter demonstrating power loss analysis of the high-side MOSFET and the freewheeling body diode using the SWMON model.
+
+![LTspice schematic: Asynchronous buck converter switching loss analysis](example/07_PowerDeviceCharacterization/02_PowerLossAnalysis/BUCK_ASYNC_SWLOSS/BUCK_ASYNC_SWLOSS.png)
+
+---
 ## Component Usage Matrix
 
 ![LTspicePowerSim component usage matrix for example circuits](img/ExampleList.png)
